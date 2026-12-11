@@ -1641,7 +1641,7 @@ sr-mpls-iosxr-eveng-lab/
 
 ## Related Lab
 
-**[MPLS-TE Lab (RSVP-TE)](https://github.com/bosamart/Cisco-IOS-XR-MPLS-Traffic-Engineering-Lab)** — same topology, same VPN, but using classic LDP + RSVP-TE. Build both to understand why the industry moved to Segment Routing.
+**MPLS-TE Lab (RSVP-TE)** (not public) — same topology, same VPN, but using classic LDP + RSVP-TE. Build both to understand why the industry moved to Segment Routing.
 
 ---
 
